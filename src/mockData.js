@@ -1,0 +1,93 @@
+export const initialItems = [
+  {
+    id: "item-1",
+    title: "Black Leather Bifold Wallet",
+    type: "lost",
+    category: "Documents",
+    date: "2026-05-22",
+    location: "Downtown Subway Station, Line 2 Platform",
+    description: "Lost a black leather Fossil brand bifold wallet. Contains a driver's license, two credit cards, and some cash. There is a small scratch on the front bottom corner.",
+    contactEmail: "mark.spence@example.com",
+    reward: "$50",
+    reporterName: "Mark Spence",
+    status: "open"
+  },
+  {
+    id: "item-2",
+    title: "Silver Toyota Car Key fob",
+    type: "found",
+    category: "Keys",
+    date: "2026-05-23",
+    location: "Central Park Near the Bethesda Fountain",
+    description: "Found a Toyota car key fob with a blue climbing carabiner keychain attached to it. Appears to be in working condition. Found sitting on a bench.",
+    contactEmail: "sarah.jenkins@example.com",
+    reward: "None",
+    reporterName: "Sarah Jenkins",
+    status: "open"
+  },
+  {
+    id: "item-3",
+    title: "Tabby Cat with Red Collar",
+    type: "lost",
+    category: "Pets",
+    date: "2026-05-20",
+    location: "Oakridge Residential Area",
+    description: "Our beloved brown tabby cat named 'Milo' got out. He has green eyes and is wearing a red collar with a silver bell. He is very friendly but might be scared.",
+    contactEmail: "pet_lovers@example.com",
+    reward: "$200",
+    reporterName: "The Henderson Family",
+    status: "open"
+  },
+  {
+    id: "item-4",
+    title: "Sony WH-1000XM4 Headphones",
+    type: "found",
+    category: "Electronics",
+    date: "2026-05-24",
+    location: "University Library, 3rd Floor Study Room",
+    description: "Left behind on a study desk. Sony noise-canceling headphones, silver/sand color, inside their gray carrying case with charging cable.",
+    contactEmail: "lib_staff@example.com",
+    reward: "None",
+    reporterName: "Library Admin",
+    status: "open"
+  },
+  {
+    id: "item-5",
+    title: "Black Herschel Backpack",
+    type: "lost",
+    category: "Clothing",
+    date: "2026-05-18",
+    location: "State University Gym Locker Room",
+    description: "Lost my black Herschel Heritage backpack containing a 13-inch Macbook Air, a gray spiral notebook, and a blue water bottle. Left it near the lockers.",
+    contactEmail: "alex.t@example.com",
+    reward: "$100",
+    reporterName: "Alex Turner",
+    status: "claimed"
+  },
+  {
+    id: "item-6",
+    title: "Gold Wedding Band",
+    type: "found",
+    category: "Jewelry",
+    date: "2026-05-21",
+    location: "City Beach near Volleyball Courts",
+    description: "Found a gold wedding band in the sand. Has a small engraving on the inside: 'Forever J & K 2018'. Please provide matching details to claim.",
+    contactEmail: "lifeguard.sam@example.com",
+    reward: "None",
+    reporterName: "Sam Higgins",
+    status: "open"
+  },
+  {
+    id: "item-7",
+    title: "Designer Reading Glasses",
+    type: "lost",
+    category: "Other",
+    date: "2026-05-19",
+    location: "Starbucks on 5th Avenue",
+    description: "Tortoiseshell frame prescription reading glasses. Brand is Ray-Ban. Might have been left on the corner table or in the restroom.",
+    contactEmail: "linda.k@example.com",
+    reward: "$20",
+    reporterName: "Linda K.",
+    status: "open"
+  }
+];
